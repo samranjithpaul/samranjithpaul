@@ -1,4 +1,3 @@
-![Sam Ranjith Paul](https://raw.githubusercontent.com/samranjithpaul/Readme_styles/main/assets/style-1/boot.svg)
 
 <!-- Profile Header -->
 <h1 align="center">Hello World!, I'm Sam 👋🏽</h1>
