@@ -3,18 +3,19 @@
 <h1 align="center">Hello World!, I'm Sam 👋🏽</h1>
 <h2 align="center">Software Dev by Day | Debugger by Night</h3>
 
+<!--
 <h6 align="center">
   <a href="https://sam-ranjith-paul.vercel.app/" target="_blank">
     My code, my craft — take a look.
   </a>
 </h6>
 
+-->
 
 ---
 
 <p align="center">
   <a href="https://sam-ranjith-paul.vercel.app/">Portfolio</a> ·
-  <a href="https://github.com/samranjithpaul/sam">Portfolio source</a> ·
   <a href="https://buymeacoffee.com/samranjithpaul">☕ Buy Me a Coffee</a>
 </p>
 
