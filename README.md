@@ -4,13 +4,22 @@
 <h2 align="center">Software Dev by Day | Debugger by Night</h3>
 
 <h6 align="center">
-  <a href="https://sam-terminal.vercel.app" target="_blank">
+  <a href="https://sam-ranjith-paul.vercel.app/" target="_blank">
     My code, my craft — take a look.
   </a>
 </h6>
 
 
 ---
+
+<p align="center">
+  <a href="https://sam-ranjith-paul.vercel.app/">Portfolio</a> ·
+  <a href="https://github.com/samranjithpaul/sam">Portfolio source</a> ·
+  <a href="https://buymeacoffee.com/samranjithpaul">☕ Buy Me a Coffee</a>
+</p>
+
+<p align="center">I make indie websites, small games, interactive art, and practical tools. If something I built made you smile or helped you out, you can <a href="https://buymeacoffee.com/samranjithpaul">support my next experiment</a>.</p>
+
 <p align="center">
   <img 
     src="https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif" 
