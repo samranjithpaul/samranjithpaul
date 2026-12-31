@@ -15,8 +15,8 @@
 ---
 
 <p align="center">
-  <a href="https://sam-ranjith-paul.vercel.app/">Portfolio</a> ·
-  <a href="https://buymeacoffee.com/samranjithpaul">☕ Buy Me a Coffee</a>
+  <h2 href="https://sam-ranjith-paul.vercel.app/">Portfolio</a> ·
+  <h2 href="https://buymeacoffee.com/samranjithpaul">☕ Buy Me a Coffee</a>
 </p>
 
 <p align="center">I make indie websites, small games, interactive art, and practical tools. If something I built made you smile or helped you out, you can <a href="https://buymeacoffee.com/samranjithpaul">support my next experiment</a>.</p>
