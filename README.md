@@ -15,7 +15,7 @@
 ---
 
 <p align="center">
-  <h2 href="https://sam-ranjith-paul.vercel.app/">Portfolio</a> ·
+  <1 href="https://sam-ranjith-paul.vercel.app/">Portfolio</a> ·
   <h2 href="https://buymeacoffee.com/samranjithpaul">☕ Buy Me a Coffee</a>
 </p>
 
